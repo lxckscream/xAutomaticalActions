@@ -1,0 +1,5 @@
+name: xAutomaticalActions
+version: '${version}'
+main: ru.iqoo.xautomaticalactions.XAutomaticalActions
+api-version: '1.16'
+authors: [_IQOO_]
